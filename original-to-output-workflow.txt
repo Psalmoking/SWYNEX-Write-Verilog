@@ -1,29 +1,14 @@
-Input fields variable names: 
-case_id: Represent the id for each test case/input combination
-reset: this variable keeps the reset value (high (1) or low(0))
-enable: this variable represents the enable signal
-input_a: this holds the value of the input variable a
-input_b: this holds the value of the input variable b 
-expected_output: this would hold the value that is expected to be produced by the design digital controller
-
-
-Tools used: 
-Code Editor: VS Code
-Compiler: Icarus Verilog 
-Version Control: Github
+Workflow: 
+Having designed the truth table in task one, I already had the digital controller logic. 
 
 Icarus verilog was installed on my Ubuntu machine using the code snippets below: 
 sudo apt update
 sudo apt install iverilog gtkwave
 
-
-
-Workflow: 
-Having designed the truth table in task one, I already had the digital controller logic. 
-
 Firstly, I opened a window in VS Code, and I created a folder for this assignment. Then I wrote the module and its testbench. 
-Afterwards, the design and testbench were compiled using the command below: 
+The digital controller logic was written in the DigitalController.v file, while the testbench was written in the tbDigitalController.v file. The testbench first tests all the normal input cases, testing all possible 4-bit input combination for {reset, enable, input_a, input_b}, then it tests the missing input case, then the constraint violation case and finally the reset priority case. 
+
+Afterwards, the design and testbench were compiled using iverilog with the command below: 
 
 iverilog -o DigitalController DigitalController.v tbDigitalController.v
-
 vvp DigitalController

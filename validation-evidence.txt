@@ -1,0 +1,26 @@
+NORMAL CASE
+PASS case_id:T01: reset=0 enable=0 a=0 b=0 expected_outcome=0 outcome=0
+PASS case_id:T02: reset=0 enable=0 a=0 b=1 expected_outcome=0 outcome=0
+PASS case_id:T03: reset=0 enable=0 a=1 b=0 expected_outcome=0 outcome=0
+PASS case_id:T04: reset=0 enable=0 a=1 b=1 expected_outcome=0 outcome=0
+PASS case_id:T05: reset=0 enable=1 a=0 b=0 expected_outcome=0 outcome=0
+PASS case_id:T06: reset=0 enable=1 a=0 b=1 expected_outcome=0 outcome=0
+PASS case_id:T07: reset=0 enable=1 a=1 b=0 expected_outcome=0 outcome=0
+PASS case_id:T08: reset=0 enable=1 a=1 b=1 expected_outcome=1 outcome=1
+PASS case_id:T09: reset=1 enable=0 a=0 b=0 expected_outcome=0 outcome=0
+PASS case_id:T10: reset=1 enable=0 a=0 b=1 expected_outcome=0 outcome=0
+PASS case_id:T11: reset=1 enable=0 a=1 b=0 expected_outcome=0 outcome=0
+PASS case_id:T12: reset=1 enable=0 a=1 b=1 expected_outcome=0 outcome=0
+PASS case_id:T13: reset=1 enable=1 a=0 b=0 expected_outcome=0 outcome=0
+PASS case_id:T14: reset=1 enable=1 a=0 b=1 expected_outcome=0 outcome=0
+PASS case_id:T15: reset=1 enable=1 a=1 b=0 expected_outcome=0 outcome=0
+PASS case_id:T16: reset=1 enable=1 a=1 b=1 expected_outcome=0 outcome=0
+
+MISSING INPUT CASE
+PASS: reset=0 enable=1 a=z b=1 expected_outcome=x outcome=x
+
+CONSTRAINT VIOLATION CASE
+PASS: reset=0 enable=1 a=x b=1 expected_outcome=x outcome=x
+
+RESET PRIORITY CASE
+PASS: reset=1 enable=1 a=1 b=1 expected_outcome=0 outcome=0

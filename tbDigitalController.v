@@ -22,16 +22,17 @@ module tbDigitalController;
       total = total + 1;
       expected_outcome = (i == 4'b0111);
       if (outcome !== expected_outcome) begin
-        $display("FAIL case_id:T%02d: reset=%b enable=%b a=%b b=%b expected_outcome=%b got=%b",
+        $display("FAIL case_id:T%02d: reset=%b enable=%b a=%b b=%b expected_outcome=%b outcome=%b",
                  i + 1, reset, enable, input_a, input_b, expected_outcome, outcome);
       end else
         $display(
-            "PASS case_id:T%02d: reset=%b enable=%b a=%b b=%b -> %b",
+            "PASS case_id:T%02d: reset=%b enable=%b a=%b b=%b expected_outcome=%b outcome=%b",
             i + 1,
             reset,
             enable,
             input_a,
             input_b,
+            expected_outcome,
             outcome
         );
     end
