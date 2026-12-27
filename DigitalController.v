@@ -1,4 +1,4 @@
-module Controller (
+module DigitalController (
     input  wire reset,
     input  wire enable,
     input  wire input_a,
