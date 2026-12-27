@@ -21,4 +21,9 @@ sudo apt install iverilog gtkwave
 Workflow: 
 Having designed the truth table in task one, I already had the digital controller logic. 
 
-Firstly, I opened a window in VS Code, and I created a folder for this assignment. Then I wrote the module and its testbench. Then 
+Firstly, I opened a window in VS Code, and I created a folder for this assignment. Then I wrote the module and its testbench. 
+Afterwards, the design and testbench were compiled using the command below: 
+
+iverilog -o DigitalController DigitalController.v tbDigitalController.v
+
+vvp DigitalController
